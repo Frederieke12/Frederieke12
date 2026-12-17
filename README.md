@@ -28,4 +28,4 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft_Modding-62B47A?style=flat&logo=modrinth&logoColor=white)
 
 ### Find my mods
-Coming soon...
+Coming soon..
