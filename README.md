@@ -13,7 +13,6 @@
 | Project | What it does |
 |---|---|
 | [Kan ik een T-shirt aan?](https://github.com/Frederieke12/Kan-ik-een-tshirt-aan-) | Weather app that tells you what to wear |
-| [Portfolio](https://github.com/Frederieke12/Portfolio) | My personal portfolio |
 | [Interactive Flowers](https://github.com/Frederieke12/interactive-flowers) | Procedural WebGL bouquet — [open and rotate the live demo](https://frederieke12.github.io/interactive-flowers/) |
 | Death Tracker | Minecraft mod, coming soon on Modrinth & CurseForge |
 
